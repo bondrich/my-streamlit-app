@@ -1,0 +1,35 @@
+# uv 가상환경
+.venv/
+
+# 비밀키 및 환경 변수
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python 바이트코드, 캐시 및 빌드 산출물
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+
+# 로컬 데이터, DB, 로그
+*.log
+logs/
+*.sqlite
+*.sqlite3
+*.db
+data/raw/
+*.csv
+*.xlsx
+
+# OS 및 VS Code 로컬 파일
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json

@@ -1,0 +1,40 @@
+[server]
+port = 8501
+# address = "0.0.0.0"
+headless = false
+runOnSave = true
+fileWatcherType = "auto"
+maxUploadSize = 500            # MB
+enableCORS = false
+enableXsrfProtection = true
+enableStaticServing = true     # static/ 폴더 서빙 활성화
+
+[browser]
+gatherUsageStats = false
+# serverAddress = "0.0.0.0"
+
+[logger]
+level = "info"                  # debug / info / warning / error
+
+[client]
+toolbarMode = "auto"            # auto / developer / viewer / minimal
+showErrorDetails = true
+
+# [runner]
+# magicEnabled = true             # 마지막 표현식 자동 출력 (st.write 생략)
+# fastReruns = true               # 빠른 재실행 (실험적이지만 거의 안정)
+
+# [theme]
+# base = "light"
+# primaryColor = "#FF4B4B"
+# backgroundColor = "#FFFFFF"
+# secondaryBackgroundColor = "#F0F2F6"
+# textColor = "#262730"
+# font = "sans serif"             # "sans serif" / "serif" / "monospace"
+# [theme]
+# base = "auto"
+# primaryColor = "#00C2A8"          # 버튼·강조색
+# backgroundColor = "#0E1117"
+# secondaryBackgroundColor = "#1E2330"
+# textColor = "#E6E6E6"
+# font = "monospace"
