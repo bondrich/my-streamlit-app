@@ -21,6 +21,20 @@ def get_public_data(page_no=1, num_of_rows=10, store_name=""):
         timeout=30
     )
 
+    # print("===== 요청 정보 =====")
+    # print("URL:", response.url)
+
+    # print("\n===== 응답 정보 =====")
+    # print("Status:", response.status_code)
+    # print("Reason:", response.reason)
+
+    # print("\n===== 응답 헤더 =====")
+    # print(response.headers)
+
+    # print("\n===== 응답 본문 =====")
+    # print(response.text)
+
+    # HTTP 오류확인
     response.raise_for_status()
 
     # JSON 응답
@@ -50,7 +64,8 @@ def extract_items(data):
 
     if isinstance(items, dict):
         items = [items]
-
+    
+    print(f'items: {items}')
     return items
 
 

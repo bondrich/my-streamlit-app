@@ -14,7 +14,6 @@ st.title("🏪 우체국 제로페이 가맹점 조회")
 # 검색 조건
 # --------------------------------
 with st.container(border=True):
-
     col1, col2 = st.columns([2, 1])
 
     with col1:
@@ -26,7 +25,7 @@ with st.container(border=True):
     with col2:
         num_of_rows = st.selectbox(
             "조회 건수",
-            [10, 20, 50, 100, 200],
+            [10, 20, 50, 100],
             index=0
         )
 
@@ -42,14 +41,12 @@ with st.container(border=True):
         use_container_width=True
     )
 
-
 # --------------------------------
 # API 호출
 # --------------------------------
 if search_btn:
     try:
         with st.spinner("데이터 조회 중..."):
-
             result = get_public_data(
                 page_no=int(page_no),
                 num_of_rows=num_of_rows,
@@ -57,7 +54,6 @@ if search_btn:
             )
 
             items = extract_items(result)
-
             total_count = get_total_count(result)
 
         if items:
@@ -88,7 +84,6 @@ if search_btn:
             ]
 
             if all(col in df.columns for col in phone_cols):
-
                 df["전화번호"] = (
                     df[phone_cols]
                     .fillna("")
